@@ -1,0 +1,17 @@
+# Enhanced Password Generator Requirements
+# Tất cả các module này đều có sẵn trong Python standard library
+
+# Core modules (built-in)
+# - random
+# - string  
+# - secrets
+# - json
+# - os
+# - datetime
+# - re
+
+# GUI module (usually included with Python)
+# - tkinter
+
+# Không cần cài đặt thêm package nào
+# Ứng dụng chỉ sử dụng Python standard library
